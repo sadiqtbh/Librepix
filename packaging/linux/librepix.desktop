@@ -1,0 +1,11 @@
+# Developed by Yeasin Arafat Sadiq — https://sadiqtbh.dev
+[Desktop Entry]
+Type=Application
+Name=LibrePix
+Comment=Native photo and image editor
+Exec=librepix %f
+Icon=librepix
+Terminal=false
+Categories=Graphics;Photography;
+MimeType=image/png;image/jpeg;image/webp;image/bmp;image/tiff;
+StartupNotify=true

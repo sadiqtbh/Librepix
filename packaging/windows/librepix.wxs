@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Developed by Yeasin Arafat Sadiq — https://sadiqtbh.dev -->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*"
+           UpgradeCode="7C2E9A41-6B18-4F0D-9C55-2A8E1D4B7F30"
+           Name="LibrePix"
+           Version="1.0.0"
+           Manufacturer="Yeasin Arafat Sadiq"
+           Language="1033">
+    <Package InstallerVersion="200"
+             Compressed="yes"
+             InstallScope="perMachine"
+             Description="LibrePix photo editor"
+             Manufacturer="Yeasin Arafat Sadiq" />
+    <MajorUpgrade DowngradeErrorMessage="A newer LibrePix is already installed." />
+    <Media Id="1" Cabinet="librepix.cab" EmbedCab="yes" />
+    <Icon Id="LibrePixIcon" SourceFile="assets/brand/librepix-icon.ico" />
+    <Property Id="ARPPRODUCTICON" Value="LibrePixIcon" />
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder" Name="PFiles">
+        <Directory Id="INSTALLDIR" Name="LibrePix">
+          <Component Id="MainExecutable" Guid="1F6A8C20-4D73-4B91-A2E8-9C0B5D17E644">
+            <File Id="LibrePixExe" Source="dist/librepix.exe" KeyPath="yes" />
+            <Shortcut Id="StartMenuShortcut"
+                      Directory="ProgramMenuDir"
+                      Name="LibrePix"
+                      WorkingDirectory="INSTALLDIR"
+                      Icon="LibrePixIcon"
+                      IconIndex="0"
+                      Advertise="yes" />
+            <Shortcut Id="DesktopShortcut"
+                      Directory="DesktopFolder"
+                      Name="LibrePix"
+                      WorkingDirectory="INSTALLDIR"
+                      Icon="LibrePixIcon"
+                      IconIndex="0"
+                      Advertise="yes" />
+          </Component>
+          <Component Id="AppIcon" Guid="8B3D1E70-5A42-4C19-B6F0-3E9A7C2D8155">
+            <File Id="LibrePixIco" Source="assets/brand/librepix-icon.ico" KeyPath="yes" />
+          </Component>
+          <Component Id="Docs" Guid="4C9E2A18-7B60-4D35-8F11-6A0C9E3B7248">
+            <File Id="Readme" Source="README.md" KeyPath="yes" />
+            <File Id="LicenseFile" Source="LICENSE" />
+            <File Id="Notices" Source="THIRD_PARTY_NOTICES.md" />
+          </Component>
+        </Directory>
+      </Directory>
+      <Directory Id="ProgramMenuFolder" Name="Programs">
+        <Directory Id="ProgramMenuDir" Name="LibrePix">
+          <Component Id="StartMenuFolder" Guid="2D8F6B41-9C05-4E77-A1B3-5F0D8C6E2941">
+            <RemoveFolder Id="RemoveStartMenu" On="uninstall" />
+            <RegistryValue Root="HKCU" Key="Software\YeasinArafatSadiq\LibrePix" Name="StartMenu" Type="integer" Value="1" KeyPath="yes" />
+          </Component>
+        </Directory>
+      </Directory>
+      <Directory Id="DesktopFolder" Name="Desktop" />
+    </Directory>
+
+    <Feature Id="Complete" Title="LibrePix" Level="1">
+      <ComponentRef Id="MainExecutable" />
+      <ComponentRef Id="AppIcon" />
+      <ComponentRef Id="Docs" />
+      <ComponentRef Id="StartMenuFolder" />
+    </Feature>
+  </Product>
+</Wix>

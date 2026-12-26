@@ -1,0 +1,6 @@
+# Developed by Yeasin Arafat Sadiq — https://sadiqtbh.dev
+/target
+**/*.rs.bk
+.DS_Store
+*.swp
+/dist/

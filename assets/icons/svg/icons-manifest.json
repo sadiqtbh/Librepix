@@ -1,0 +1,417 @@
+{
+  "set": "LibrePix editor icons",
+  "viewBox": "0 0 20 20",
+  "color": "currentColor",
+  "recommendedTint": "#D4D4D4",
+  "count": 68,
+  "icons": [
+    {
+      "id": "move",
+      "name": "Move Tool",
+      "file": "move.svg",
+      "group": "tool"
+    },
+    {
+      "id": "marquee",
+      "name": "Rectangular Marquee Tool",
+      "file": "marquee.svg",
+      "group": "tool"
+    },
+    {
+      "id": "lasso",
+      "name": "Lasso Tool",
+      "file": "lasso.svg",
+      "group": "tool"
+    },
+    {
+      "id": "magic-wand",
+      "name": "Magic Wand Tool",
+      "file": "magic-wand.svg",
+      "group": "tool"
+    },
+    {
+      "id": "crop",
+      "name": "Crop Tool",
+      "file": "crop.svg",
+      "group": "tool"
+    },
+    {
+      "id": "eyedropper",
+      "name": "Eyedropper Tool",
+      "file": "eyedropper.svg",
+      "group": "tool"
+    },
+    {
+      "id": "spot-healing",
+      "name": "Spot Healing Brush Tool",
+      "file": "spot-healing.svg",
+      "group": "tool"
+    },
+    {
+      "id": "brush",
+      "name": "Brush Tool",
+      "file": "brush.svg",
+      "group": "tool"
+    },
+    {
+      "id": "clone-stamp",
+      "name": "Clone Stamp Tool",
+      "file": "clone-stamp.svg",
+      "group": "tool"
+    },
+    {
+      "id": "eraser",
+      "name": "Eraser Tool",
+      "file": "eraser.svg",
+      "group": "tool"
+    },
+    {
+      "id": "gradient",
+      "name": "Gradient Tool",
+      "file": "gradient.svg",
+      "group": "tool"
+    },
+    {
+      "id": "pen",
+      "name": "Pen Tool",
+      "file": "pen.svg",
+      "group": "tool"
+    },
+    {
+      "id": "type",
+      "name": "Horizontal Type Tool",
+      "file": "type.svg",
+      "group": "tool"
+    },
+    {
+      "id": "shape",
+      "name": "Rectangle Tool",
+      "file": "shape.svg",
+      "group": "tool"
+    },
+    {
+      "id": "hand",
+      "name": "Hand Tool",
+      "file": "hand.svg",
+      "group": "tool"
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom Tool",
+      "file": "zoom.svg",
+      "group": "tool"
+    },
+    {
+      "id": "quick-mask",
+      "name": "Edit in Quick Mask Mode",
+      "file": "quick-mask.svg",
+      "group": "tool"
+    },
+    {
+      "id": "screen-mode",
+      "name": "Change Screen Mode",
+      "file": "screen-mode.svg",
+      "group": "tool"
+    },
+    {
+      "id": "swap-colors",
+      "name": "Swap Foreground and Background",
+      "file": "swap-colors.svg",
+      "group": "micro"
+    },
+    {
+      "id": "default-colors",
+      "name": "Default Foreground and Background",
+      "file": "default-colors.svg",
+      "group": "micro"
+    },
+    {
+      "id": "eye-open",
+      "name": "Layer Visible",
+      "file": "eye-open.svg",
+      "group": "panel"
+    },
+    {
+      "id": "eye-closed",
+      "name": "Layer Hidden",
+      "file": "eye-closed.svg",
+      "group": "panel"
+    },
+    {
+      "id": "lock-transparent",
+      "name": "Lock Transparent Pixels",
+      "file": "lock-transparent.svg",
+      "group": "panel"
+    },
+    {
+      "id": "lock-pixels",
+      "name": "Lock Image Pixels",
+      "file": "lock-pixels.svg",
+      "group": "panel"
+    },
+    {
+      "id": "lock-position",
+      "name": "Lock Position",
+      "file": "lock-position.svg",
+      "group": "panel"
+    },
+    {
+      "id": "lock-all",
+      "name": "Lock All",
+      "file": "lock-all.svg",
+      "group": "panel"
+    },
+    {
+      "id": "link",
+      "name": "Link Layers",
+      "file": "link.svg",
+      "group": "panel"
+    },
+    {
+      "id": "fx",
+      "name": "Layer Style (fx)",
+      "file": "fx.svg",
+      "group": "panel"
+    },
+    {
+      "id": "layer-mask",
+      "name": "Add Layer Mask",
+      "file": "layer-mask.svg",
+      "group": "panel"
+    },
+    {
+      "id": "adjustment-layer",
+      "name": "New Fill or Adjustment Layer",
+      "file": "adjustment-layer.svg",
+      "group": "panel"
+    },
+    {
+      "id": "new-group",
+      "name": "New Group",
+      "file": "new-group.svg",
+      "group": "panel"
+    },
+    {
+      "id": "new-layer",
+      "name": "Create New Layer",
+      "file": "new-layer.svg",
+      "group": "panel"
+    },
+    {
+      "id": "trash",
+      "name": "Delete Layer",
+      "file": "trash.svg",
+      "group": "panel"
+    },
+    {
+      "id": "curves",
+      "name": "Curves",
+      "file": "curves.svg",
+      "group": "panel"
+    },
+    {
+      "id": "levels",
+      "name": "Levels",
+      "file": "levels.svg",
+      "group": "panel"
+    },
+    {
+      "id": "hue-sat",
+      "name": "Hue/Saturation",
+      "file": "hue-sat.svg",
+      "group": "panel"
+    },
+    {
+      "id": "navigator",
+      "name": "Navigator",
+      "file": "navigator.svg",
+      "group": "panel"
+    },
+    {
+      "id": "histogram",
+      "name": "Histogram",
+      "file": "histogram.svg",
+      "group": "panel"
+    },
+    {
+      "id": "info",
+      "name": "Info",
+      "file": "info.svg",
+      "group": "panel"
+    },
+    {
+      "id": "properties",
+      "name": "Properties",
+      "file": "properties.svg",
+      "group": "panel"
+    },
+    {
+      "id": "layers",
+      "name": "Layers",
+      "file": "layers.svg",
+      "group": "panel"
+    },
+    {
+      "id": "channels",
+      "name": "Channels",
+      "file": "channels.svg",
+      "group": "panel"
+    },
+    {
+      "id": "paths",
+      "name": "Paths",
+      "file": "paths.svg",
+      "group": "panel"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "file": "search.svg",
+      "group": "panel"
+    },
+    {
+      "id": "menu-hamburger",
+      "name": "Panel Menu",
+      "file": "menu-hamburger.svg",
+      "group": "panel"
+    },
+    {
+      "id": "chevron-down",
+      "name": "Chevron Down",
+      "file": "chevron-down.svg",
+      "group": "panel"
+    },
+    {
+      "id": "chevron-right",
+      "name": "Chevron Right",
+      "file": "chevron-right.svg",
+      "group": "ui"
+    },
+    {
+      "id": "close",
+      "name": "Close",
+      "file": "close.svg",
+      "group": "ui"
+    },
+    {
+      "id": "check",
+      "name": "Check",
+      "file": "check.svg",
+      "group": "ui"
+    },
+    {
+      "id": "align-left",
+      "name": "Align Left Edges",
+      "file": "align-left.svg",
+      "group": "ui"
+    },
+    {
+      "id": "align-center-h",
+      "name": "Align Horizontal Centers",
+      "file": "align-center-h.svg",
+      "group": "ui"
+    },
+    {
+      "id": "align-right",
+      "name": "Align Right Edges",
+      "file": "align-right.svg",
+      "group": "ui"
+    },
+    {
+      "id": "align-top",
+      "name": "Align Top Edges",
+      "file": "align-top.svg",
+      "group": "ui"
+    },
+    {
+      "id": "align-middle-v",
+      "name": "Align Vertical Centers",
+      "file": "align-middle-v.svg",
+      "group": "ui"
+    },
+    {
+      "id": "align-bottom",
+      "name": "Align Bottom Edges",
+      "file": "align-bottom.svg",
+      "group": "ui"
+    },
+    {
+      "id": "distribute-h",
+      "name": "Distribute Horizontally",
+      "file": "distribute-h.svg",
+      "group": "ui"
+    },
+    {
+      "id": "select-new",
+      "name": "New Selection",
+      "file": "select-new.svg",
+      "group": "ui"
+    },
+    {
+      "id": "select-add",
+      "name": "Add to Selection",
+      "file": "select-add.svg",
+      "group": "ui"
+    },
+    {
+      "id": "select-subtract",
+      "name": "Subtract from Selection",
+      "file": "select-subtract.svg",
+      "group": "ui"
+    },
+    {
+      "id": "select-intersect",
+      "name": "Intersect with Selection",
+      "file": "select-intersect.svg",
+      "group": "ui"
+    },
+    {
+      "id": "text-align-left",
+      "name": "Left Align Text",
+      "file": "text-align-left.svg",
+      "group": "ui"
+    },
+    {
+      "id": "text-align-center",
+      "name": "Center Text",
+      "file": "text-align-center.svg",
+      "group": "ui"
+    },
+    {
+      "id": "text-align-right",
+      "name": "Right Align Text",
+      "file": "text-align-right.svg",
+      "group": "ui"
+    },
+    {
+      "id": "airbrush",
+      "name": "Airbrush",
+      "file": "airbrush.svg",
+      "group": "ui"
+    },
+    {
+      "id": "pressure",
+      "name": "Pressure Control",
+      "file": "pressure.svg",
+      "group": "ui"
+    },
+    {
+      "id": "collapse-panels",
+      "name": "Collapse Panels",
+      "file": "collapse-panels.svg",
+      "group": "ui"
+    },
+    {
+      "id": "clip-to-layer",
+      "name": "Clip to Layer",
+      "file": "clip-to-layer.svg",
+      "group": "ui"
+    },
+    {
+      "id": "reset",
+      "name": "Reset",
+      "file": "reset.svg",
+      "group": "ui"
+    }
+  ]
+}

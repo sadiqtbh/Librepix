@@ -1,0 +1,183 @@
+<!-- Developed by Yeasin Arafat Sadiq — https://sadiqtbh.dev -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LibrePix — Native photo editor by Yeasin Arafat Sadiq</title>
+  <meta name="description" content="LibrePix is a native photo and image editor developed by Yeasin Arafat Sadiq. Layers, masks, adjustments, brushes, type, and PSD files, written in pure Rust.">
+  <meta name="author" content="Yeasin Arafat Sadiq">
+  <meta property="og:title" content="LibrePix — Native photo editor by Yeasin Arafat Sadiq">
+  <meta property="og:description" content="LibrePix is a native photo and image editor developed by Yeasin Arafat Sadiq. Layers, masks, adjustments, brushes, type, and PSD files, written in pure Rust.">
+  <meta property="og:url" content="https://librepix.sadiqtbh.app">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://librepix.sadiqtbh.app/assets/librepix-icon-1024.png">
+  <link rel="canonical" href="https://librepix.sadiqtbh.app">
+  <link rel="icon" href="assets/librepix-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/librepix-icon-64.png" sizes="64x64" type="image/png">
+  <link rel="apple-touch-icon" href="assets/librepix-icon-256.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "LibrePix",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Linux, Windows",
+    "url": "https://librepix.sadiqtbh.app",
+    "description": "LibrePix is a native photo and image editor developed by Yeasin Arafat Sadiq.",
+    "author": {
+      "@type": "Person",
+      "name": "Yeasin Arafat Sadiq",
+      "url": "https://sadiqtbh.dev"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Yeasin Arafat Sadiq",
+      "url": "https://sadiqtbh.dev"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Yeasin Arafat Sadiq",
+      "url": "https://sadiqtbh.dev"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top">
+      <img src="assets/librepix-icon.svg" alt="LibrePix" width="36" height="36">
+      <span>LibrePix</span>
+    </a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#screens">Screens</a>
+      <a href="#download">Download</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Native photo editor · Pure Rust</p>
+        <h1>Edit photographs with layers, masks, and a quiet studio desk.</h1>
+        <p class="lede">LibrePix is an offline desktop editor for photographs and graphics. Open a picture, stack adjustments, paint with a real brush, set type, and save a layered project — without an account or a network connection.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#download">Download LibrePix</a>
+          <a class="btn ghost" href="#features">See the tools</a>
+        </div>
+        <p class="credit">Developed by Yeasin Arafat Sadiq · Software developer</p>
+      </div>
+      <div class="hero-art">
+        <img src="screenshots/editor-desktop.png" alt="LibrePix studio workspace with the Harbor Light composition, Curves editor, and layers" width="1440" height="900">
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2>A complete editing desk</h2>
+      <div class="grid">
+        <article>
+          <h3>Layers that stay editable</h3>
+          <p>Pixel layers, groups, type, shapes, and adjustment layers, with live thumbnails, masks, and drop-shadow layer styles.</p>
+        </article>
+        <article>
+          <h3>Selections and brushes</h3>
+          <p>Rectangle and ellipse marquees, freehand lasso, magic wand, crop, clone, fill, and gradient. Brush size, hardness, and opacity are live on the tool rail.</p>
+        </article>
+        <article>
+          <h3>Adjustments and filters</h3>
+          <p>Curves and Levels sit over a live histogram. Vibrance, hue, exposure, and more stay editable as layers. Blur, sharpen, pixelate, twirl, and wave preview from a filter dialog.</p>
+        </article>
+        <article>
+          <h3>Files you already have</h3>
+          <p>Open and save PNG, JPEG, WebP, BMP, and TIFF. Keep layers in PSD or the native <code>.lpx</code> project. Export a flat copy with quality and scale.</p>
+        </article>
+        <article>
+          <h3>History you can walk</h3>
+          <p>Undo, redo, and jump to an earlier step from the History panel. Keyboard shortcuts cover new, open, save, select, and the main tools.</p>
+        </article>
+        <article>
+          <h3>Offline and local</h3>
+          <p>LibrePix reads and writes files on your machine. Preferences stay in your user config folder. Nothing is uploaded.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="screens" class="section">
+      <h2>The studio</h2>
+      <p class="section-lead">Screenshots of the running LibrePix editor.</p>
+      <div class="shots" id="shot-grid">
+        <figure>
+          <img src="screenshots/editor-desktop.png" alt="LibrePix studio workspace with the Alpine Dusk composition, Curves, and layers" width="1440" height="900">
+          <figcaption>Studio workspace with Curves, histogram, and live layers</figcaption>
+        </figure>
+        <figure>
+          <img src="screenshots/editor-about.png" alt="LibrePix About dialog with the flagship P icon and Yeasin Arafat Sadiq attribution" width="1440" height="900">
+          <figcaption>About dialog with the flagship P icon and developer attribution</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="download" class="section download">
+      <h2>Download</h2>
+      <p>Download LibrePix v1.0.0 from the <a href="https://github.com/sadiqtbh/Librepix/releases/tag/v1.0.0">GitHub release</a>.</p>
+      <ul class="downloads">
+        <li><a href="https://github.com/sadiqtbh/Librepix/releases/download/v1.0.0/librepix-1.0.0-windows-x86_64-setup.exe">Windows setup installer (.exe)</a> — <code>librepix-1.0.0-windows-x86_64-setup.exe</code></li>
+        <li><a href="https://github.com/sadiqtbh/Librepix/releases/download/v1.0.0/librepix-1.0.0-x86_64.msi">Windows installer (.msi)</a> — <code>librepix-1.0.0-x86_64.msi</code></li>
+        <li id="windows-download"><a href="https://github.com/sadiqtbh/Librepix/releases/download/v1.0.0/librepix-1.0.0-windows-x86_64.zip">Windows portable zip</a> — <code>librepix-1.0.0-windows-x86_64.zip</code></li>
+        <li><a href="https://github.com/sadiqtbh/Librepix/releases/download/v1.0.0/librepix.exe">Windows executable (.exe)</a> — <code>librepix.exe</code></li>
+        <li><a href="https://github.com/sadiqtbh/Librepix/releases/download/v1.0.0/librepix_1.0.0_amd64.deb">Debian / Ubuntu package (.deb)</a> — <code>librepix_1.0.0_amd64.deb</code></li>
+        <li><a href="https://github.com/sadiqtbh/Librepix/releases/download/v1.0.0/librepix-1.0.0-linux-x86_64.tar.gz">Linux x86_64 tarball</a> — <code>librepix-1.0.0-linux-x86_64.tar.gz</code></li>
+      </ul>
+      <p class="note">Build from source with <code>cargo build --release</code>. See the README for install steps.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="assets/librepix-icon.svg" alt="LibrePix" width="36" height="36">
+      <span>LibrePix</span>
+      <div>
+        <p>Developed by Yeasin Arafat Sadiq</p>
+        <p>Software developer</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="https://librepix.sadiqtbh.app">Official Website: https://librepix.sadiqtbh.app</a>
+      <a href="https://sadiqtbh.dev">Developer website: https://sadiqtbh.dev</a>
+      <a href="https://github.com/sadiqtbh">GitHub: https://github.com/sadiqtbh</a>
+      <a href="mailto:mail@sadiqtbh.dev">Contact: mail@sadiqtbh.dev</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+    <div class="more-apps">
+      <h2>More apps by Yeasin Arafat Sadiq</h2>
+      <ul>
+        <li><a href="https://www.typegrid.site">TypeGrid</a></li>
+        <li><a href="https://docklume.click">Docklume</a></li>
+        <li><a href="https://oneappdock.com">OneAppDock</a></li>
+        <li><a href="https://deskinbox.online">DeskInbox</a></li>
+        <li><a href="https://www.layercraft.pics">LayerCraft</a></li>
+        <li><a href="https://notracefiles.app">NoTrace Files</a></li>
+        <li><a href="https://ovpnix.xyz">OVPNix</a></li>
+        <li><a href="https://librepdf.sadiqtbh.app">LibrePDF</a></li>
+        <li><a href="https://grizzlyproxy.ovpnix.xyz">GrizzlyProxy</a></li>
+        <li><a href="https://sadiqtbh.dev/apps/placeshift">PlaceShift</a></li>
+        <li><a href="https://mailpulse.sadiqtbh.dev">MailPulse</a></li>
+        <li><a href="https://opendevicemirror.online">OpenDeviceMirror</a></li>
+        <li><a href="https://wipevault.pro">WipeVault</a></li>
+        <li><a href="https://sadiqtbh.dev">Winlume</a></li>
+        <li><a href="https://tools.sadiqtbh.dev">Tools by Sadiq</a></li>
+        <li><a href="https://ui.sadiqtbh.dev">Sadiq UI</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
